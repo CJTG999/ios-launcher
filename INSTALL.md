@@ -29,6 +29,9 @@ In case you still do not know which installation method to use, look at the imag
 > \
 > \
 > Apple Developer Certificate method only requires a computer if you want to enable JIT. LiveContainer indirectly requires a computer as LiveContainer itself has to be sideloaded through SideStore
+> \
+> \ 
+> A guide to install for free is [here](installforfree.md)
 
 # Which Method is The Most Suitable For You?
 > [!NOTE]
