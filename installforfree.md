@@ -1,3 +1,5 @@
+## Free Geode Install Guide for iOS
+
 1. Confirm you have an iOS device running iOS 16 or newer with a passcode set, connected to Wi-Fi, and with the full App Store version of Geometry Dash installed.
 2. Confirm you have a computer and USB cable (Windows PC with iTunes installed, Mac, or Linux with `usbmuxd` installed) for the one-time SideStore and pairing file install.
 3. Download `iloader` from the official SideStore / `iloader` GitHub releases on your computer.
@@ -24,3 +26,5 @@
 24. *Option B (Full JIT Mode via StikDebug):* Connect your iPhone or iPad to your computer via USB, open `iloader`, go to **Manage Pairing File**, and click **Place** next to **StikDebug**.
 25. *Option B (Full JIT Mode via StikDebug):* Make sure Wi-Fi and the WireGuard tunnel are on, open **StikDebug** once to initialize it (on iOS 26, enable **Silent Audio** and **Background Location** inside StikDebug settings), then open **Geode** and tap **Launch**.
 26. *Weekly Refresh:* Connect to Wi-Fi every 5–6 days (since free Apple ID signatures expire after 7 days), open **WireGuard** and toggle the SideStore tunnel **On**, then open **SideStore > My Apps** and tap **Refresh All** so SideStore and Geode stay signed.
+
+*Guide by [CJTG999](https://github.com/CJTG999)*
