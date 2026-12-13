@@ -19,6 +19,8 @@ Manages installing and launching **Geometry Dash** with **Geode** for iOS.
 
 If you have any further questions, or need help, be sure to join [our Discord server](https://discord.gg/9e43WMKzhp)!
 
+*An easy to understand guide to install Geode for free can be found [here](installforfree.md)*
+
 ## Building / Development
 
 To build this project, you must have the following prerequisites installed:
